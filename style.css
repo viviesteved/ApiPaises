@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e0, #ffc0cb);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #5a2a3a;
+}
+
+main {
+    background-color: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+#busca h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+#paisInput {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 15px;
+    outline: none;
+    background-color: #ffe4ec;
+    color: #5a2a3a;
+    font-size: 14px;
+}
+
+#paisInput::placeholder {
+    color: #b76e8a;
+}
+
+#buscarBtn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff8fab;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#buscarBtn:hover {
+    background-color: #ff6f91;
+}
+
+#resultado {
+    margin-top: 20px;
+    display: none; 
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#resultado h2 {
+    margin-bottom: 5px;
+}
+
+#resultado img {
+    border-radius: 10px;
+    width: 150px;
+}
+
+#resultado p {
+    font-size: 14px;
+}
